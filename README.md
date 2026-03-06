@@ -159,5 +159,5 @@ MIT License — feel free to use and modify!
 
 Built with ️ on Raspberry Pi 4
 ```bash
-ssh jj@jj-pi.local
+ssh your_username@raspberrypi.local
 ```
